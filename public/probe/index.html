@@ -1,0 +1,8 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Playback probe</title><link rel="stylesheet" href="/probe/style.css"><script type="module" src="/probe/app.mjs"></script></head>
+<body><main><h1>Playback probe</h1><p>Download four locally generated clips and play them on this device. Each clip is 24 fps. Keep this tab visible until the test finishes.</p>
+<button id="run">Run probe</button> <a href="/">Back to Stremio</a>
+<p id="status" role="status">The test sends sample timings, playback results and frame rates to your player server.</p>
+<canvas aria-label="Test clip"></canvas>
+<div class="scroll"><table><thead><tr><th>Sample</th><th>Download</th><th>First frame¹</th><th>Drawn fps</th><th>Longest gap</th></tr></thead><tbody id="rows"></tbody></table></div>
+<p>¹ Measured after download. Download speed includes request latency. The samples bypass Torrentio, TorBox and server conversion.</p>
+</main></body></html>

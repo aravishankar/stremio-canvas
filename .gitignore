@@ -1,0 +1,14 @@
+node_modules/
+.local/
+.engine/
+stremio-web/
+public/demo.webm
+public/probe/*.mp4
+public/probe/speed-sample.json
+*.log
+*.key
+*.crt
+*.pem
+.env
+.env.*
+.player-password
